@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Feedback – PDRM Pulau Pinang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="top-header">
+    <div class="logo-svg">
+      <img src="pdrm-logo.webp" alt="PDRM Pulau Pinang official badge logo" width="48" height="48" style="border-radius:50%;object-fit:cover;">
+    </div>
+    <div class="brand">
+      <h1>Polis Diraja Malaysia – Pulau Pinang</h1>
+      <p>Community Safety &amp; Crime Prevention Awareness</p>
+    </div>
+    <div class="header-actions">
+      <button class="theme-btn" data-theme-toggle aria-label="Switch to dark mode" type="button">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="navbar-inner">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About PDRM Penang</a></li>
+        <li><a href="awareness.html">Awareness</a></li>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="contact.html" class="active" aria-current="page">Contact &amp; Feedback</a></li>
+        <li><a href="aboutme.html">About Me</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+        <span>Contact &amp; Feedback</span>
+      </nav>
+      <div class="hero-badge">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+        Get in Touch
+      </div>
+      <h2>Contact &amp; Feedback</h2>
+      <p>Share your suggestions, report safety concerns, or reach out to PDRM Pulau Pinang directly.</p>
+    </div>
+  </section>
+
+  <main id="main" class="main-wrap">
+    <div class="contact-layout fade-in">
+      <div class="form-card">
+        <h3>Send Us Your Feedback</h3>
+
+        <form
+          id="feedbackForm"
+          action="https://docs.google.com/forms/u/0/d/e/1FAIpQLSehsdrRr2mSImaiyPHwEewOuqXGoUyHGjZX-PvaUEHbZgfJ5A/formResponse"
+          method="post"
+          novalidate
+        >
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name <span aria-hidden="true" style="color:#c0392b;">*</span></label>
+              <input type="text" id="name" name="entry.1836053201" placeholder="Your full name" required autocomplete="name">
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address <span aria-hidden="true" style="color:#c0392b;">*</span></label>
+              <input type="email" id="email" name="entry.813211786" placeholder="you@example.com" required autocomplete="email">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="topic">Topic</label>
+            <select id="topic" name="entry.296644958">
+              <option value="">Select a topic...</option>
+              <option value="Crime Prevention">Crime Prevention</option>
+              <option value="Scam Awareness">Scam Awareness</option>
+              <option value="Road Safety">Road Safety</option>
+              <option value="Community Programs">Community Programs</option>
+              <option value="General Suggestion">General Suggestion</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Feedback / Suggestions <span aria-hidden="true" style="color:#c0392b;">*</span></label>
+            <textarea id="message" name="entry.147800398" placeholder="Share your feedback, suggestions, or safety concerns..." required></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn" id="submitBtn">Send Feedback</button>
+
+          <div id="statusMessage" class="status-message" role="status" aria-live="polite"></div>
+        </form>
+
+        <p class="form-note">
+          Your feedback will be sent directly into the linked Google Form response sheet.<br>
+          You can also email directly:
+          <a href="mailto:feedback@pdrm-pinang-awareness.edu.my">feedback@pdrm-pinang-awareness.edu.my</a><br>
+          <em>This form is for the academic project (IMS458) and is not monitored by PDRM.</em>
+        </p>
+      </div>
+
+      <aside class="contact-sidebar">
+        <div class="info-card">
+          <h4>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            IPK Pulau Pinang
+          </h4>
+          <ul class="info-list">
+            <li>
+              <div class="info-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--navy-light)" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <div><span class="info-label">Address</span>Jalan Penang, 10000 George Town, Pulau Pinang</div>
+            </li>
+            <li>
+              <div class="info-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--navy-light)" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8 8.91a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+              <div><span class="info-label">Phone</span>04-646 5522</div>
+            </li>
+            <li>
+              <div class="info-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--navy-light)" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+              <div><span class="info-label">Hours</span>24 hours, 7 days a week</div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h4>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            Reporting Channels
+          </h4>
+          <ul class="info-list">
+            <li>
+              <div class="info-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8 8.91a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+              <div><span class="info-label">Emergency</span>999 — Police / Fire / Ambulance</div>
+            </li>
+            <li>
+              <div class="info-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--navy-light)" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8 8.91a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+              <div><span class="info-label">CCID Scam Hotline</span>03-2610 2222</div>
+            </li>
+            <li>
+              <div class="info-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--navy-light)" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8 8.91a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+              <div><span class="info-label">Bukit Aman Hotline</span>03-2031 9999</div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h4>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Official Platforms
+          </h4>
+          <ul class="info-list">
+            <li>
+              <div class="info-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--navy-light)" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+              <div><span class="info-label">Website</span><a href="https://www.rmp.gov.my" target="_blank" rel="noopener noreferrer" style="color:var(--navy-light);">www.rmp.gov.my</a></div>
+            </li>
+            <li>
+              <div class="info-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--navy-light)" stroke-width="2" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></div>
+              <div><span class="info-label">Facebook</span>PDRM Pulau Pinang Official Page</div>
+            </li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <section class="emergency-section fade-in">
+      <div class="section-label">Emergency</div>
+      <h2 class="section-title">Emergency &amp; Hotline Numbers</h2>
+      <p class="section-desc">If you are in immediate danger or witnessing a crime, always call 999 first. For scam-related reports use the CCID hotline.</p>
+      <div class="em-grid">
+        <div class="em-card">
+          <span class="em-number">999</span>
+          <span class="em-label">Police Emergency</span>
+          <span class="em-sub">Available 24/7</span>
+        </div>
+        <div class="em-card">
+          <span class="em-number">04-646 5522</span>
+          <span class="em-label">IPK Pulau Pinang</span>
+          <span class="em-sub">State HQ</span>
+        </div>
+        <div class="em-card">
+          <span class="em-number">03-2610 2222</span>
+          <span class="em-label">CCID Scam Hotline</span>
+          <span class="em-sub">Scam reports only</span>
+        </div>
+        <div class="em-card">
+          <span class="em-number">03-2031 9999</span>
+          <span class="em-label">Bukit Aman Hotline</span>
+          <span class="em-sub">Federal HQ</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Disclaimer: This website is developed by DVP 2026 for academic purposes (IMS458) and is <strong>not</strong> an official PDRM Pulau Pinang communication channel.</p>
+    <p style="margin-top:6px;">For official information, visit <a href="https://www.rmp.gov.my" target="_blank" rel="noopener noreferrer">www.rmp.gov.my</a></p>
+  </footer>
+
+  <script>
+    (function(){
+      const btn = document.querySelector('[data-theme-toggle]');
+      const root = document.documentElement;
+      let theme = matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light';
+
+      root.setAttribute('data-theme', theme);
+
+      function updateIcon(){
+        btn.innerHTML = theme === 'dark'
+          ? '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>'
+          : '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+
+        btn.setAttribute('aria-label', 'Switch to ' + (theme === 'dark' ? 'light' : 'dark') + ' mode');
+      }
+
+      updateIcon();
+
+      btn.addEventListener('click', function(){
+        theme = theme === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', theme);
+        updateIcon();
+      });
+    })();
+
+    (function(){
+      const form = document.getElementById('feedbackForm');
+      const submitBtn = document.getElementById('submitBtn');
+      const statusMessage = document.getElementById('statusMessage');
+
+      function showStatus(type, message){
+        statusMessage.className = 'status-message ' + type;
+        statusMessage.textContent = message;
+      }
+
+      function clearStatus(){
+        statusMessage.className = 'status-message';
+        statusMessage.textContent = '';
+      }
+
+      form.addEventListener('submit', async function(e){
+        e.preventDefault();
+        clearStatus();
+
+        if(!form.checkValidity()){
+          form.reportValidity();
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+
+        try{
+          const formData = new FormData(form);
+
+          await fetch(form.action, {
+            method: 'POST',
+            mode: 'no-cors',
+            body: formData
+          });
+
+          showStatus('success', 'Feedback sent successfully. Thank you for your response.');
+          form.reset();
+        }catch(error){
+          showStatus('error', 'Submission failed. Please try again in a moment.');
+        }finally{
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Send Feedback';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
+
+ni ok ke?
+</query>
